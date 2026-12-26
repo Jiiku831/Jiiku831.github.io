@@ -1,15 +1,4 @@
 events = {
-    "158": {
-        "event_id": "158",
-        "event_type": "marathon",
-        "name": "\u6614\u65e5\u306eRead-aloud",
-        "orderedName": "158 \u6614\u65e5\u306eRead-aloud",
-        "nick": "read",
-        "orderedNick": "158 read",
-        "start": 1740031200.0,
-        "end": 1740571200.0,
-        "len": 150
-    },
     "159": {
         "event_id": "159",
         "event_type": "marathon",
