@@ -1,15 +1,4 @@
 events = {
-    "159": {
-        "event_id": "159",
-        "event_type": "marathon",
-        "name": "Connect hearts message",
-        "orderedName": "159 Connect hearts message",
-        "nick": "connect saki",
-        "orderedNick": "159 connect saki",
-        "start": 1740722400.0,
-        "end": 1741435200.0,
-        "len": 198
-    },
     "160": {
         "event_id": "160",
         "event_type": "marathon",
